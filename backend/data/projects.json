@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Tree Planting in Kerala",
+    "category": "Climate",
+    "location": "Kerala, India",
+    "lat": 10.8505,
+    "lng": 76.2711,
+    "description": "Community tree plantation drive.",
+    "members": 25,
+    "createdAt": "2025-10-01T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Digital Literacy Drive",
+    "category": "Education",
+    "location": "Bengaluru, India",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "description": "Teaching basic computer skills.",
+    "members": 40,
+    "createdAt": "2025-09-20T09:00:00Z"
+  }
+]
